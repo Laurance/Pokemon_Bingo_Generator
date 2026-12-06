@@ -1,0 +1,104 @@
+slug,member,name,format,companion,body,skin,hair,hair_colour,beard,beard_colour,headwear,headwear_colour,robe,robe_colour,mantle,mantle_colour,belt_colour,item_right,item_left,item_front,signature,reference
+adam,1,Adam,single,,man,tan,short,brown,short,brown,none,,leaves,leaf,none,,,,,,"Fig-leaf clothes and bare arms, hands empty: the first man",Genesis 3:7
+eve,1,Eve,single,,woman,tan,long,brown,none,,none,,leaves,leaf,none,,,apple,,,"Fig-leaf dress, long hair and the fruit",Genesis 3:6
+cain,1,Cain,single,,man,olive,curly,red,short,red,none,,fur,brown,none,,,,,fruit-basket,"Red curly hair, fur tunic, his offering of the field's produce",Genesis 4:3
+abel,1,Abel,single,,man,light,short,brown,none,,headband,teal,tunic,cream,none,,brown,,,lamb,"Young shepherd carrying a lamb, his offering",Genesis 4:4
+enoch,1,Enoch,single,,man,light,short,white,long,white,headband,red,robe,yellow,none,,brown,scroll,,,"White-bearded, golden robe and a scroll: he walked with God",Genesis 5:24
+noah,1,Noah,single,,man,light,hidden,white,xlong,white,headscarf,cream,robe,brown,none,,tan,,,ark,"Very long white beard, holding a little ark",Genesis 6:14
+shem,1,Shem,single,,man,olive,short,darkbrown,short,darkbrown,headband,blue,tunic,blue,none,,brown,plank,,,"Blue tunic, a plank for the ark",Genesis 6:10
+ham,1,Ham,single,,man,brown,curly,black,short,black,headband,red,tunic,red,none,,brown,hammer,,,"Red tunic, a hammer for the ark",Genesis 6:10
+japheth,1,Japheth,single,,man,light,short,blond,short,blond,headband,green,tunic,green,none,,brown,axe,,,"Fair hair, green tunic, an axe for the ark",Genesis 6:10
+abraham,1,Abraham,single,,man,tan,hidden,white,xlong,white,headscarf,orange,robe,brown,cloak,orange,tan,crook,,,"Old shepherd in an orange headscarf and cloak, with a crook",Genesis 12:5
+sarah,1,Sarah,single,,woman,light,fringe,white,none,,veil,cream,robe,red,none,,gold,,,baby,"White-haired mother holding baby Isaac",Genesis 21:2
+hagar,1,Hagar,single,,woman,brown,fringe,black,none,,veil,green,robe,cream,none,,red,waterskin,,,"Green veil, water skin for the desert",Genesis 21:14
+ishmael,1,Ishmael,single,,man,brown,curly,black,none,,headband,yellow,tunic,olive,none,,brown,bow,,,"Young archer with a bow",Genesis 21:20
+lot,1,Lot,single,,man,tan,short,darkbrown,full,darkbrown,headscarf,grey,robe,teal,none,,brown,bundle,,,"Grey headscarf, fleeing Sodom with a bundle on a stick",Genesis 19:16
+melchizedek,1,Melchizedek,single,,man,olive,hidden,white,long,white,tall-crown,gold,robe,white,sash,gold,gold,cup,bread,,"Priest-king in white, tall gold crown, bread and wine",Genesis 14:18
+isaac,1,Isaac,single,,man,light,short,brown,none,,headband,orange,tunic,tan,none,,brown,,,firewood,"Young man carrying the firewood up the mountain",Genesis 22:6
+rebekah,1,Rebekah,single,,woman,tan,fringe,darkbrown,none,,veil,blue,robe,red,none,,gold,jar,,,"Blue veil, a water jar from the well",Genesis 24:15
+jacob,1,Jacob,single,,man,tan,short,darkbrown,short,darkbrown,headscarf,teal,robe,brown,none,,teal,ladder,,,"Teal headscarf and the ladder of his dream",Genesis 28:12
+esau,1,Esau,single,,man,light,wild,red,full,red,none,,fur,brown,none,,,,,stew,"Red and hairy, fur clothes, the bowl of red stew",Genesis 25:25
+reuben,1,Reuben,single,,man,olive,short,brown,short,brown,headband,green,robe,orange,none,,green,mandrake,,,"Orange robe, holding the mandrake flowers he found",Genesis 30:14
+joseph-son-of-jacob,1,Joseph (son of Jacob),single,,man,light,short,darkbrown,none,,none,,striped,rainbow,none,,gold,,,,"The coat of many colours",Genesis 37:3
+job,1,Job,single,,man,tan,bald,grey,long,grey,none,,rags,tan,none,,brown,,,,"Shaved head, patched sackcloth",Job 1:20
+moses,1,Moses,single,,man,light,long,white,xlong,white,none,,robe,red,cloak,cream,gold,staff,tablets,,"The two stone tablets and his staff",Exodus 34:29
+aaron,1,Aaron,single,,man,light,hidden,white,long,white,high-priest,white,ephod,blue,none,,gold,budding-staff,,,"High priest's turban and breastplate, the staff that blossomed",Numbers 17:8
+miriam,1,Miriam,single,,woman,tan,fringe,brown,none,,veil,red,robe,orange,none,,yellow,tambourine,,,"Red veil and a tambourine",Exodus 15:20
+balaam,1,Balaam,wide128,donkey,man,olive,hidden,grey,full,grey,turban,purple,robe,violet,none,,gold,staff,,,"Purple turban, with his talking donkey",Numbers 22:28
+joshua,1,Joshua,single,,man,light,short,brown,short,brown,headband,red,armour,silver,none,,red,shofar,,,"Soldier in silver armour with the ram's horn of Jericho",Joshua 6:20
+caleb,1,Caleb,single,,man,tan,short,grey,full,grey,headband,green,robe,red,none,,green,grapes,,,"The giant bunch of grapes from Canaan",Numbers 13:23
+rahab,1,Rahab,single,,woman,olive,fringe,black,none,,veil,crimson,robe,yellow,none,,crimson,red-cord,,,"The scarlet cord from her window",Joshua 2:18
+deborah,1,Deborah,single,,woman,tan,fringe,darkbrown,none,,veil,teal,robe,yellow,none,,teal,palm,,,"Judge under the palm tree: a palm branch",Judges 4:5
+gideon,1,Gideon,single,,man,light,short,darkbrown,short,darkbrown,headband,teal,robe,green,none,,brown,torch,pitcher,,"A torch in one hand and a clay jar in the other",Judges 7:20
+jephthah,1,Jephthah,single,,man,olive,short,black,full,black,none,,armour,bronze,none,,red,sword,shield,,"Warrior in bronze armour, sword and shield",Judges 11:32
+samson,1,Samson,single,,man,tan,flowing,darkbrown,short,darkbrown,none,,tunic,orange,none,,brown,jawbone,,,"Uncut long hair and the jawbone",Judges 15:15
+delilah,1,Delilah,single,,woman,light,long,black,none,,circlet,gold,robe,purple,none,,gold,scissors,,,"Long black hair, purple robe, scissors",Judges 16:19
+naomi,1,Naomi,single,,woman,light,fringe,grey,none,,veil,violet,robe,brown,none,,violet,,,barley,"Grey hair, violet veil, a sheaf of barley",Ruth 2:23
+eli,1,Eli,single,,man,light,hidden,white,full,white,turban,white,robe,blue,none,,white,oil-lamp,,,"Old priest with the lamp of the temple",1 Samuel 3:3
+samuel,1,Samuel,single,,man,light,short,brown,none,,none,,ephod,cream,none,,cream,oil-horn,,,"Young prophet in a linen ephod with the horn of oil",1 Samuel 16:13
+king-saul,1,King Saul,single,,man,tan,short,black,full,black,crown,gold,robe,blue,cape,red,gold,spear,,,"Crown, red cape and a spear",1 Samuel 18:10
+goliath,1,Goliath,single,,man,olive,hidden,black,full,black,helmet,bronze,armour,bronze,none,,brown,spear,shield,,"Giant in a bronze helmet and armour",1 Samuel 17:5
+david,1,David,single,,man,light,curly,auburn,none,,none,,tunic,tan,none,,red,sling,harp,,"Ruddy shepherd boy with a sling and a harp",1 Samuel 17:40
+bathsheba,1,Bathsheba,single,,woman,light,fringe,brown,none,,tiara,gold,robe,pink,cape,pink,gold,,,,"Pink robe and cape, a queen's tiara",1 Kings 2:19
+amnon,1,Amnon,single,,man,light,short,darkbrown,short,darkbrown,circlet,gold,robe,crimson,none,,gold,bread,,,"Prince in crimson, holding bread",2 Samuel 13:6
+absalom,1,Absalom,single,,man,light,flowing,auburn,none,,circlet,gold,robe,blue,none,,gold,,,,"His famous long flowing hair",2 Samuel 14:26
+king-solomon,1,King Solomon,single,,man,light,short,auburn,full,auburn,crown,gold,robe,red,cape,purple,gold,,,temple,"Crown, purple cape and the golden temple he built",1 Kings 6:14
+queen-of-sheba,1,Queen of Sheba,single,,woman,dark,fringe,black,none,,tiara,gold,robe,yellow,cape,teal,gold,,,treasure-chest,"A chest of gold and spices for Solomon",1 Kings 10:2
+jeroboam,1,Jeroboam,single,,man,olive,short,black,short,black,crown,silver,robe,green,none,,silver,,,golden-calf,"Silver crown and the golden calf",1 Kings 12:28
+ahab,1,Ahab,single,,man,tan,short,darkbrown,full,darkbrown,crown,gold,robe,purple,cape,crimson,gold,arrow,,,"Crown and the arrow that struck him",1 Kings 22:34
+elijah,1,Elijah,single,,man,light,wild,grey,long,grey,none,,fur,brown,cloak,teal,brown,raven,,,"Hairy cloak and the raven that fed him",1 Kings 17:6
+elisha,1,Elisha,single,,man,light,bald,brown,full,brown,none,,robe,green,cloak,brown,brown,staff,,,"Bald head and Elijah's brown cloak",2 Kings 2:23
+jonah,1,Jonah,wide128,whale,man,light,short,brown,short,brown,headband,blue,robe,orange,none,,blue,,,,"Beside the great fish",Jonah 1:17
+amos,1,Amos,single,,man,tan,short,darkbrown,short,darkbrown,headscarf,brown,robe,olive,none,,brown,plumb-line,,,"Shepherd-farmer with a plumb line",Amos 7:7
+hosea,1,Hosea,single,,man,light,short,black,short,black,headband,pink,robe,sky,none,,pink,heart,,,"Sky-blue robe and a red heart: faithful love",Hosea 3:1
+isaiah,1,Isaiah,single,,man,light,hidden,grey,long,grey,headscarf,blue,robe,white,none,,blue,tongs-coal,,,"Tongs with the burning coal",Isaiah 6:6
+micah,1,Micah,single,,man,olive,short,brown,full,brown,headband,olive,robe,brown,none,,olive,ploughshare,,,"Swords beaten into a ploughshare",Micah 4:3
+hezekiah,1,Hezekiah,single,,man,light,short,grey,full,grey,crown,gold,robe,orange,none,,gold,sundial,,,"King with the sundial whose shadow went back",2 Kings 20:11
+josiah,1,Josiah,single,,man,light,short,brown,none,,crown,gold,robe,blue,none,,gold,scroll,,,"Boy king with the Book of the Law",2 Kings 22:8
+jeremiah,1,Jeremiah,single,,man,tan,short,black,full,black,none,,robe,brown,none,,tan,,,yoke,"The wooden yoke on his shoulders",Jeremiah 27:2
+habakkuk,1,Habakkuk,single,,man,light,hidden,brown,full,brown,headscarf,yellow,robe,green,none,,yellow,slate,,,"Yellow headscarf and a writing tablet",Habakkuk 2:2
+obadiah,1,Obadiah,single,,man,brown,short,black,short,black,headband,orange,robe,teal,none,,orange,eagle,,,"An eagle on his hand",Obadiah 1:4
+nebuchadnezzar,1,Nebuchadnezzar,single,,man,olive,hidden,black,xlong,black,tall-crown,navy,robe,navy,cape,gold,gold,,,golden-statue,"Babylonian king with the golden statue",Daniel 3:1
+daniel,1,Daniel,wide96,lion,man,light,short,darkbrown,short,darkbrown,turban,blue,robe,purple,none,,gold,,,,"Calm beside a lion",Daniel 6:22
+ezekiel,1,Ezekiel,single,,man,tan,short,grey,full,grey,headscarf,cream,robe,yellow,none,,brown,wheel,,,"The wheel of his vision",Ezekiel 1:16
+esther,1,Esther,single,,woman,light,long,black,none,,crown,gold,robe,purple,cape,red,gold,sceptre,,,"Queen with the king's golden sceptre",Esther 5:2
+mordecai,1,Mordecai,single,,man,light,hidden,grey,full,grey,turban,blue,robe,sky,cape,purple,gold,signet-ring,,,"Blue turban, purple cape, the king's signet ring",Esther 8:2
+ezra,1,Ezra,single,,man,tan,hidden,white,long,white,turban,white,robe,red,none,,white,,,open-scroll,"Scribe reading from an open scroll",Nehemiah 8:5
+nehemiah,1,Nehemiah,single,,man,light,short,brown,full,brown,headband,red,tunic,red,none,,brown,trowel,brick,,"Rebuilding the wall: trowel and brick",Nehemiah 4:6
+zechariah,1,Zechariah,single,,man,light,hidden,grey,long,grey,headscarf,teal,robe,purple,none,,teal,lampstand,,,"The golden lampstand of his vision",Zechariah 4:2
+malachi,1,Malachi,single,,man,light,short,white,long,white,headband,yellow,robe,sky,none,,yellow,sun,,,"The rising sun of righteousness",Malachi 4:2
+mary,1,Mary,single,,woman,light,fringe,brown,none,,veil,blue,robe,white,none,,blue,,,lily,"Blue veil, white robe, a lily",Luke 1:30
+joseph-husband-of-mary,1,Joseph (husband of Mary),single,,man,tan,short,brown,full,brown,none,,robe,green,cloak,brown,brown,square,,,"Carpenter with a set square",Matthew 13:55
+jesus,1,Jesus,single,,man,tan,long,brown,full,brown,halo,gold,robe,white,sash,red,red,,,,"White robe, red sash and a halo, arms open",John 10:11
+three-wise-men,1,Three Wise Men,wide128,,man,light,hidden,white,long,white,crown,gold,robe,blue,none,,gold,,,gold-box,"Three crowned kings bringing gold, frankincense and myrrh",Matthew 2:11
+three-wise-men,2,Three Wise Men,wide128,,man,tan,hidden,brown,short,brown,crown,gold,robe,green,none,,gold,,,frankincense,,
+three-wise-men,3,Three Wise Men,wide128,,man,dark,hidden,black,none,,crown,gold,robe,red,none,,gold,,,myrrh,,
+john-the-baptist,1,John the Baptist,single,,man,tan,wild,darkbrown,full,darkbrown,none,,camel,camel,none,,brown,staff,honey-pot,,"Camel-hair clothes, wild hair, wild honey",Matthew 3:4
+peter,1,Peter,single,,man,light,curly,grey,short,grey,none,,robe,blue,cloak,yellow,brown,keys,,,"The keys of the kingdom",Matthew 16:19
+james-son-of-zebedee,1,James (son of Zebedee),single,,man,tan,long,brown,full,brown,wide-hat,brown,robe,green,cloak,brown,brown,gourd-staff,,,"Pilgrim's wide hat and staff with a gourd",Tradition (Santiago)
+john,1,John,single,,man,light,short,auburn,none,,none,,robe,red,cloak,green,green,,,book,"Youngest apostle, red robe, his gospel book",John 21:24
+bartholomew,1,Bartholomew (Nathanael),single,,man,olive,short,black,full,black,none,,robe,cream,cloak,blue,blue,fig,,,"A fig branch: seen under the fig tree",John 1:48
+matthew,1,Matthew,single,,man,light,short,brown,short,brown,headband,brown,robe,yellow,sash,brown,brown,quill,coins,,"Tax collector turned writer: quill and coins",Matthew 9:9
+thomas,1,Thomas,single,,man,tan,short,darkbrown,short,darkbrown,none,,robe,teal,none,,brown,spear,,,"Teal robe and a spear",Tradition
+james-son-of-alphaeus,1,James (son of Alphaeus),single,,man,olive,short,brown,short,brown,headband,yellow,robe,orange,none,,yellow,club,,,"Orange robe and a fuller's club",Tradition
+thaddeus,1,Thaddeus (Jude),single,,man,light,short,blond,short,blond,none,,robe,purple,none,,gold,letter,,,"Fair hair and his letter",Jude 1:1
+simon-the-zealot,1,Simon the Zealot,single,,man,tan,short,black,full,black,headband,red,robe,crimson,none,,red,saw,,,"Red headband, crimson robe, a saw",Tradition
+judas-iscariot,1,Judas Iscariot,single,,man,olive,short,darkbrown,short,darkbrown,none,,robe,yellow,cloak,grey,brown,money-bag,,,"The money bag",John 12:6
+mary-magdalene,1,Mary Magdalene,single,,woman,light,long,auburn,none,,none,,robe,red,none,,gold,red-egg,,,"Long auburn hair and the red egg",Tradition (Easter)
+martha,1,Martha,single,,woman,tan,fringe,brown,none,,veil,green,robe,orange,none,,green,broom,,,"Busy in the house with a broom",Luke 10:40
+mary-of-bethany,1,Mary of Bethany,single,,woman,light,fringe,black,none,,veil,sky,robe,navy,none,,sky,,,perfume-flask,"The flask of costly perfume",John 12:3
+lazarus,1,Lazarus,single,,man,light,hidden,brown,short,brown,wrap,white,wrapped,white,none,,,,,,"Still in his grave wrappings",John 11:44
+nicodemus,1,Nicodemus,single,,man,light,hidden,grey,full,grey,turban,teal,robe,navy,none,,teal,lantern,,,"Came to Jesus by night: a lantern",John 3:2
+herod-antipas,1,Herod Antipas,single,,man,olive,short,black,short,black,crown,gold,robe,red,cape,purple,gold,goblet,,,"King at his feast with a gold goblet",Mark 6:21
+caiaphas,1,Caiaphas,single,,man,tan,hidden,grey,long,grey,priest-mitre,red,robe,navy,sash,gold,gold,,,,"Tall red high priest's hat and gold sash",Matthew 26:57
+pontius-pilate,1,Pontius Pilate,single,,man,light,short,brown,none,,laurel,green,toga,white,sash,red,,,,basin,"Roman toga and laurel, washing his hands",Matthew 27:24
+joseph-of-arimathea,1,Joseph of Arimathea,single,,man,light,hidden,grey,full,grey,headscarf,green,robe,white,none,,green,,,linen,"The folded linen cloth for the tomb",Mark 15:46
+stephen,1,Stephen,single,,man,light,short,brown,none,,none,,robe,white,sash,red,red,stones,,,"Young deacon with a red stole and the stones",Acts 7:58
+philip-the-evangelist,1,Philip,single,,man,tan,short,darkbrown,short,darkbrown,headband,blue,robe,blue,none,,blue,shell,,,"Blue robe, baptism shell",Acts 8:38
+paul,1,Paul (Saul),single,,man,light,balding,black,long,black,none,,robe,green,cloak,red,red,sword,scroll,,"Balding, a sword and his letters",2 Timothy 4:13
+barnabas,1,Barnabas,single,,man,tan,short,grey,full,grey,headband,teal,robe,brown,none,,teal,satchel,,,"Travelling missionary with a satchel",Acts 13:2
+silas,1,Silas,single,,man,olive,short,black,short,black,none,,robe,grey,none,,brown,chains,,,"Broken chains from the prison",Acts 16:26
+timothy,1,Timothy,single,,man,light,short,brown,none,,none,,robe,sky,none,,brown,scroll,,,"Young, beardless, with a letter scroll",1 Timothy 4:12
+titus,1,Titus,single,,man,tan,short,black,short,black,none,,robe,olive,none,,gold,crozier,,,"Church leader's crozier",Titus 1:5
+priscilla-and-aquila,1,Priscilla and Aquila,wide96,,woman,light,fringe,brown,none,,veil,violet,robe,violet,none,,gold,needle,,,"Tentmakers: needle and a roll of tent cloth",Acts 18:3
+priscilla-and-aquila,2,Priscilla and Aquila,wide96,,man,tan,short,brown,full,brown,headband,orange,robe,green,none,,orange,,,cloth-roll,,

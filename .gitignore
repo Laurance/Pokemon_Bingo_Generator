@@ -1,0 +1,9 @@
+history/
+.venv/
+.idea/
+*.mp4
+__pycache__/
+.coverage
+.pytest_cache/
+dist/
+.DS_Store

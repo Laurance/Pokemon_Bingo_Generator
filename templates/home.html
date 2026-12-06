@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bingo</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23dc3545'/%3E%3Ccircle cx='32' cy='32' r='27' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Ctext x='32' y='33' text-anchor='middle' dominant-baseline='central' font-family='Helvetica,Arial,sans-serif' font-weight='800' font-size='36' fill='%23fff'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="{{ url_for('static', filename='vendor/bootstrap/bootstrap.min.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+</head>
+<body>
+  <main class="container py-4 home">
+    <h1 class="fw-bold mb-1">Bingo</h1>
+    <p class="text-body-secondary mb-4">Pick a game to start calling.</p>
+
+    <div class="row g-3 mb-5" id="mode-tiles">
+{% for family in families %}
+{% set first = family.playable[0] if family.playable else none %}
+      <div class="col-md-4">
+{% if first %}
+        <a class="card mode-tile shadow-sm h-100 text-decoration-none" href="{{ url_for('bingo.play', mode_id=first.mode.id) }}" data-mode="{{ family.id }}"{% if family.languages %} data-bs-toggle="modal" data-bs-target="#languages-{{ family.id }}"{% endif %}>
+          <div class="card-body">
+            <div class="mode-tile-mark mode-tile-mark-{{ family.id }}" aria-hidden="true"></div>
+            <h2 class="h4 fw-bold mb-1">{{ family.title }}</h2>
+            <p class="text-body-secondary mb-0">{{ first.catalogue|length }} to draw{% if family.languages %} · {{ family.modes|map(attribute='mode.language')|join(', ') }}{% endif %}</p>
+          </div>
+        </a>
+{% else %}
+{% set status = family.modes[0] %}
+        <div class="card mode-tile mode-tile-disabled h-100" aria-disabled="true" data-mode="{{ family.id }}">
+          <div class="card-body">
+            <div class="mode-tile-mark mode-tile-mark-{{ family.id }}" aria-hidden="true"></div>
+            <h2 class="h4 fw-bold mb-1">{{ family.title }}</h2>
+{% if status.reason %}
+            <p class="text-danger small mb-0">Unavailable: {{ status.reason }}</p>
+{% else %}
+            <p class="text-body-secondary mb-0">Coming soon</p>
+{% endif %}
+          </div>
+        </div>
+{% endif %}
+      </div>
+{% endfor %}
+    </div>
+
+    <section class="card shadow-sm" aria-labelledby="cards-title">
+      <div class="card-body">
+        <h2 class="h4 fw-bold" id="cards-title">Print cards</h2>
+        <p class="text-body-secondary">Makes a PDF with one random card per page, ready to print on A4.</p>
+        <form id="cards-form" action="{{ url_for('bingo.cards_pdf') }}" method="get" class="row g-3 align-items-end" novalidate>
+          <div class="col-sm-5">
+            <label for="cards-mode" class="form-label">Game</label>
+            <select id="cards-mode" name="mode" class="form-select">
+{% for status in modes %}
+              <option value="{{ status.mode.id }}"{% if not status.available %} disabled{% endif %}>{{ status.mode.option_label }}{% if not status.available %} (not available){% endif %}</option>
+{% endfor %}
+            </select>
+          </div>
+          <div class="col-sm-3">
+            <label for="cards-count" class="form-label">How many cards</label>
+            <input id="cards-count" name="count" type="number" class="form-control" min="1" max="{{ max_cards }}" step="1" value="10" inputmode="numeric" required>
+          </div>
+          <div class="col-sm-4">
+            <button type="submit" class="btn btn-danger w-100" id="cards-btn">Generate PDF</button>
+          </div>
+        </form>
+        <div id="cards-message" class="mt-3 small" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+{% for family in families if family.languages and family.playable %}
+  <div class="modal fade" id="languages-{{ family.id }}" tabindex="-1" aria-labelledby="languages-{{ family.id }}-title" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-sm">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="languages-{{ family.id }}-title">Choose a language</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body d-grid gap-2 language-choices">
+{% for status in family.modes %}
+{% if status.available %}
+          <a class="btn btn-lg language-choice language-choice-{{ family.id }}" href="{{ url_for('bingo.play', mode_id=status.mode.id) }}" data-mode="{{ status.mode.id }}">{{ status.mode.language }}</a>
+{% else %}
+          <div>
+            <button type="button" class="btn btn-lg w-100 language-choice language-choice-{{ family.id }}" disabled data-mode="{{ status.mode.id }}">{{ status.mode.language }}</button>
+            <p class="small mb-0 mt-1 {{ 'text-danger' if status.reason else 'text-body-secondary' }}">{% if status.reason %}Unavailable: {{ status.reason }}{% else %}Coming soon{% endif %}</p>
+          </div>
+{% endif %}
+{% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+{% endfor %}
+  <script src="{{ url_for('static', filename='vendor/bootstrap/bootstrap.bundle.min.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/home.js') }}"></script>
+</body>
+</html>
